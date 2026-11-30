@@ -9,7 +9,7 @@ I've been part of discussions where disabled people described their experiences 
 
 <figure>
     <img src="/img/mind-the-gap.jpg" alt="At an open train door, the carriage floor is nearly a foot above the platform. The platform tiles read MIND THE GAP">
-    <figcaption>By WillMcC (Own work), <a href="https://creativecommons.org/licenses/by-sa/3.0" >CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/wiki/Special:Redirect/page/4379199">voa Wikimedia</a></figcaption>
+    <figcaption>By WillMcC (Own work), <a href="https://creativecommons.org/licenses/by-sa/3.0" >CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/wiki/Special:Redirect/page/4379199">via Wikimedia</a></figcaption>
 </figure>
 
 Another person in the discussion was blind and couldn't read her blood test results. She explained that her screen reader just announced "page one" in the downloaded PDF. She'd booked a telehealth visit online and filled out the intake form. During the call the clinician sent a prescription to her pharmacy and ordered blood work. She'd picked up her medication and been to the lab. She wanted to go over her results before her follow-up and had to ask somebody to read them to her.
