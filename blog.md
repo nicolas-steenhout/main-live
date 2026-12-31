@@ -13,17 +13,10 @@ You can also find an [archive of posts on my old site](https://incl.ca), going b
     <article class="post">
 
       <!-- https://blog.webjeda.com/fetch-image-jekyll/-->
-      {% assign foundImage = 0 %}
-      {% assign images = post.content | split:"<img " %}
-      {% for image in images %}
-        {% if image contains 'src' %}
-            {% if foundImage == 0 %}
-                {% assign html = image | split:"/>" | first %}
-                <img {{ html }} />
-                {% assign foundImage = 1 %}
-            {% endif %}
-        {% endif %}
-      {% endfor %}
+      {% if post.content contains "<img " %}
+        {% assign images = post.content | split: "<img " %}
+        <img {{ images[1] | split: ">" | first }}>
+      {% endif %}
 
       <div class="post-details">
         <h2><a href="{{ post.url }}">{{ post.title }}</a></h2>
