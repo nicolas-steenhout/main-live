@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Introduction to screen readers for accessibility testing"
+title: Introduction to screen readers for accessibility testing
 summary: "Screen readers are programs that speak what is on a screen, or show it in braille. Many blind people use them. I explain what they are and who uses them. I also explain how you can use one to test a website or app."
 excerpt: "Screen readers: What they are, how they are used, and how you can use them for testing."
 ---
